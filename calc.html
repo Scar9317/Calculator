@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calc</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="calc.css"/>
+        <script src="calc.js"></script>
+    </head>
+
+<body onload="selectIndex();">
+<main>
+<div class="container">
+    <div class="item">    
+    <form>
+        <center><table>
+            <tr>
+                <td>
+                    <center><strong><label for="gauche">Membre de gauche:</label><br></strong></center>
+                    <input type="text" id="gauche" name="gauche"/>
+                </td>
+                <td>
+                    <select name="select" id="select" class="myForm">
+                        <option value="#">--   Op&eacute;ration --</option>
+                        <option value="+">+</option>
+                        <option value="-">-</option>
+                        <option value="*">*</option>
+                        <option value="/">/</option>
+                        <option value="%">%</option>
+                    </select>
+                </td>
+                <td>
+                    <center><strong><label for="droite">Membre de droite:</label><br></strong></center>
+                    <input type="text" id="droite" name="droite" class="myForm"/>
+                </td>
+            </tr>
+            <tr>
+                <td>
+
+                </td>
+                <td>
+                    <center><input type="button" value="Try me!" id="submit" onclick="positive();" class="button"/></center>
+                </td>
+                <td>
+                    <center><input type="reset" value="Reset" class="button"/></center>
+                </td>
+            </tr>
+        </table></center>
+        <div id="result" name="result"></div>
+    </form>
+    </div>
+</div>
+</main>
+</body>
+</html>
